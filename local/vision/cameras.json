@@ -1,0 +1,47 @@
+[
+  {
+    "slot": 1,
+    "name": "Webcam",
+    "source": 0,
+    "areas": [
+      {
+        "name": "Restricted area",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "what": [
+          "person"
+        ],
+        "mode": "alarm",
+        "touch": "body",
+        "who": "strangers",
+        "hours": null,
+        "dwell": 0,
+        "together": false,
+        "inward": false,
+        "ambulance": false,
+        "tell": false,
+        "on": true,
+        "id": 1
+      }
+    ],
+    "masks": [],
+    "record": "alerts",
+    "people": true
+  }
+]
